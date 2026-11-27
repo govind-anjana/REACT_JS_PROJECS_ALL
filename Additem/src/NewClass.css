@@ -1,0 +1,47 @@
+
+.header{
+    border:2px solid red;
+    padding: 0;
+    margin: 0;
+}
+.h1{
+    text-align: center;
+    background-color: black;
+    color:white;
+    padding: 5px;
+}
+button{
+    font-size: 25px;
+    font-weight: 600;
+    border-radius: 10px;
+    border:none;
+    /* margin:10px; */
+}
+header button{
+    background-color: orange;
+    min-width:80px;
+    text-transform: uppercase;
+}
+.cource{
+
+    margin-top:20px;
+    /* border:2px solid red; */
+    text-align:center;
+}
+.cource button{
+    min-width: 120px;
+    background-color: gold;
+    padding:2px 5px;;
+}
+.active{
+    display: block;
+}
+.noactive{
+    display: none;
+}
+.Yearbtn{
+    border:2px solid black;
+}
+.years{
+    border:2px solid blue;
+}

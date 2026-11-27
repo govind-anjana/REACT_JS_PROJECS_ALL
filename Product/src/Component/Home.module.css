@@ -1,0 +1,31 @@
+:root{
+    --red:red;
+    --silver:silver;
+    --white:white;
+    --black:rgb(34, 32, 32);
+}
+.heading{
+    border:2px solid var(--white);
+}
+.width{
+    width:20%;
+    box-shadow: 0px 0px 10px 3px var(--silver);
+    padding:3px;
+}
+.width:hover{
+    box-shadow: 0px 0px 10px 3px var(--black);
+
+}
+.image{
+    width:100%;
+    height:250px;
+    background-size: cover;
+}
+.text{
+    /* border:2px solid var(--red); */
+    white-space: nowrap;
+    /* width:200px; */
+    height:30px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

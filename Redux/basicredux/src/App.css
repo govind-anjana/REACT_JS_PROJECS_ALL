@@ -1,0 +1,16 @@
+.main{
+  width:40%;
+  border:2px solid red;
+  display: grid;
+  place-items: center;
+  margin:15% auto;
+}
+button{
+  min-width: 40px;
+}
+input[type="text"]{
+  width:90px;
+  margin-right:10px;
+  border:2px solid red;
+  outline:none;
+}

@@ -1,0 +1,39 @@
+*{
+    padding: 0px;margin: 0;box-sizing: border-box;
+}
+.header{
+    width:25%;
+    border:2px solid red;
+    padding:3px;
+    margin:10% auto;
+}
+.span2{
+    display: flex;
+    justify-content: space-between; 
+    /* border:2px solid red; */
+}
+p span{
+    font-size: 20px;  
+}
+.sp{
+    /* transform: translateY(20px); */
+    text-align: justify;
+    color: rgb(173, 170, 170);
+    
+}
+button{
+    border:2px solid black;
+    width:40px;
+    height:40px;
+    background-color: silver;
+    margin: 0px;
+
+}
+hr{
+    border:2px solid red;
+    border-radius: 10px;
+}
+.ans{
+    border:2px solid red;
+
+}
