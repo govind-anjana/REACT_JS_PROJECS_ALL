@@ -1,0 +1,17 @@
+.main{
+  display: flex;
+}
+.inner{
+  width:100%;
+}
+.items{
+  margin:5% 10%;
+}
+button{
+  margin:10px;
+  /* cursor: pointer; */
+}
+.form{
+  width:80%;
+  margin:5% 10%;
+}

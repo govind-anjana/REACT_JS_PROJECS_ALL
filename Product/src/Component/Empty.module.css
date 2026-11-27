@@ -1,0 +1,19 @@
+.header{
+    /* border:2px solid blue; */
+    padding:10px;
+}
+.main{
+    width:50%;
+    /* border:2px solid blue; */
+    padding:10px;
+    margin:5% auto 0;
+    text-align:center;  
+}
+img{
+    width:50%;
+    height:50%;
+    background-size:cover;
+}
+.btn{
+    width:30%;
+}
