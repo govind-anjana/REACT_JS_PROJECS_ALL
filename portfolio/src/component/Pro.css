@@ -1,0 +1,106 @@
+*{
+    padding: 0;margin: 0;box-sizing: border-box;
+}
+.main{
+    border:2px solid red;
+    min-height:90vh;
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f5f5dc;
+    flex-wrap: wrap;
+}
+.card{
+    width:220px;
+    height:300px;
+    position: relative;
+    background: silver;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    cursor: pointer;
+    box-shadow: 10px 0px 20px black,inset 300px 0 50px gray;
+    transform: perspective(3000px) rotateZ(0);
+    /* transform-style: preserve-3d; */
+    transition: all 1s ease;
+    filter: grayscale(1);
+
+}
+.cover{
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: white;
+    transform-origin: left;
+    transform-style: preserve-3d;
+    transition: all 1s ease;
+
+}
+.cover img{
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    /* object-fit: cover; */
+    background-size: cover;
+    backface-visibility: hidden;
+}
+.card img:nth-child(1){
+  
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.card img:nth-child(2){
+    transform: rotateY(180deg);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.card:hover{
+    transform:perspective(3000px)  rotateZ(-10deg);
+    box-shadow: 10px 0px 20px black,inset 20px 0 50px gray;
+    filter: grayscale(0);
+}
+.card:hover .cover{
+    transform: rotateY(-130deg);
+}
+
+.content h1{
+    font-size: 25px;
+    text-align: center;
+    color:white; 
+    font-weight: bold;
+}
+.content p{
+    padding:4px 10px; 
+    text-align: justify;
+    overflow-y: auto;
+    color:chartreuse;
+    /* word-break: break-all; */
+}
+.content{
+    width:100%;
+    height:100%;
+    padding:5px;
+    background-size: cover;
+    background: url('https://images.pexels.com/photos/1686944/pexels-photo-1686944.jpeg?auto=compress&cs=tinysrgb&w=600');
+
+}
+@media screen and (max-width:800px) {
+        .main{
+            /* padding-left:20px;
+            padding-right:30px; */
+            /* align-items: end; */
+            flex-direction: column;
+        }
+        .card{
+               width:170px;
+               height:240px;
+        }
+          .card:hover .cover{
+         transform: rotateY(-115deg);
+}
+}

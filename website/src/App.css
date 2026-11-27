@@ -1,0 +1,11 @@
+ 
+ul li{
+    list-style-type: dark;
+    
+}
+
+.datalist{
+    width:80px;
+    font-weight: 600;
+    color:black;
+}

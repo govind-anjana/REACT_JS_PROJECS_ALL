@@ -1,0 +1,16 @@
+/* Sidebar style */
+.sidebar {
+  width: 200px;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+/* Hide sidebar when not checked */
+#sidebarToggle:not(:checked) ~ .d-flex .sidebar {
+  margin-left: -200px;
+}
+
+/* Expand main content when sidebar is hidden */
+#sidebarToggle:not(:checked) ~ .d-flex .main-content {
+  width: 100%;
+}

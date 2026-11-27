@@ -1,0 +1,31 @@
+import { createSlice } from "@reduxjs/toolkit";
+import Datas from "../component/Data";
+// import reducer, { cardSlice } from "../../../mego/src/feature/Storeslice";
+const initialState={
+        card:[],
+        totalQuntify:0,
+        totalPrice:0,
+        item:Datas,
+
+}
+export const CreateStore=createSlice({
+    name:'card',
+    initialState,
+    reducers:{
+        addCard:(state,action)=>{
+         const find=state.card.findIndex((item)=>item.id===action.payload.id)
+         alert(find)
+           if(find>=0){
+                state.card[find].quit+=1;
+           }
+           else{
+            const go={...action.payload,quit:1}
+            state.card=[...state.card,go]
+           }
+        }
+    }
+})
+
+export const {addCard}=CreateStore.actions
+
+export default CreateStore.reducer
